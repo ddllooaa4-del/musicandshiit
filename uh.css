@@ -1,0 +1,73 @@
+html, body {
+    
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.bra {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 1000px; 
+    height: 200px;
+    background-color: transparent;
+}
+
+.dd {
+    margin-top: 40px;
+    display: flex;
+    background-color: transparent;
+    width: 500px; 
+    height: 300px;
+}
+
+.dd button {
+    width: 500px;      
+    height: 600px;
+    padding: 0;      
+    border: none;     
+    background-color: transparent; 
+    cursor: pointer;
+}
+
+.dd img {
+    width: 100%;      
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+@import url('https://fonts.googleapis.com/css2?family=Georgia:ital@1&family=Bookmania:ital@1&display=swap');
+
+.hello h1 {
+  font-family: 'Bookmania', Georgia, 'Bookman Old Style', Times, serif;
+  font-size: 4em;
+  font-weight: 700; 
+  color: rgb(233, 193, 98);
+  font-style: italic;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  letter-spacing: 1px;
+  margin: 0;
+  text-align: center;
+  line-height: 1.1;
+}
+
+.undertext h2 {
+  font-family: 'Bungee Shade', Impact, Arial Black, sans-serif;
+  font-size: 2.5em;
+  font-weight: 900; 
+  color: rgb(204, 140, 183); 
+  text-transform: uppercase; 
+ text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  letter-spacing: 3px;
+  margin: 0;
+  text-align: center;
+}
+.undertext img {
+    width: 40px;
+    height: 40px;
+    margin-top: 15px;
+}
+
